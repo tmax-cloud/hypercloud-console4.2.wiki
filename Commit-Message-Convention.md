@@ -1,9 +1,6 @@
 # Format of the commit message
-[{TITLE}](#TITLE)
-
-
-[{DESC}](#DESC)
-
+[{TITLE}](#TITLE)    
+[{DESC}](#DESC)  
 [{IMS}](#IMS)
 
 ## TITLE
