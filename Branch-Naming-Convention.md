@@ -13,9 +13,9 @@
 - develop 브랜치로부터 생성
 - develop 브랜치로 병합
 
-feature/module-name
+`feature/module-name`
 
-feature/module-name/short-description (optional)
+`feature/module-name/short-description (optional)`
 
 ### Issue
 
@@ -23,7 +23,7 @@ feature/module-name/short-description (optional)
 - develop, feature 브랜치 중 하나로부터 생성
 - 생성된 부모 브랜치로 병합 후 삭제
 
-issue/<issue number>/short-description
+`issue/<issue number>/short-description`
 
 ### Hotfix
 
@@ -31,4 +31,4 @@ issue/<issue number>/short-description
 - master 브랜치로부터 생성
 - master 브랜치, develop 브랜치로 각각 병합 후 삭제
 
-hotfix/<issue number>/short-description
+`hotfix/<issue number>/short-description`
