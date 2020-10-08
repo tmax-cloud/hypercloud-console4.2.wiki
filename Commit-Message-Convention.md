@@ -19,7 +19,7 @@
 ## IMS
 - IMS 이슈 번호 표기(없을 경우 N/A 표기)
 
-### ex)
+### e.g.
 
 ```
 [feat][patch] edit 기능 추가
